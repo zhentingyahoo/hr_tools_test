@@ -1,0 +1,5 @@
+{
+  "name": "HR Lucky Draw & Grouping Tool",
+  "description": "An all-in-one tool for HR professionals to conduct lucky draws and automatically create random groups from a list of names. Supports name input via CSV upload or direct text paste.",
+  "requestFramePermissions": []
+}
